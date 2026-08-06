@@ -45,9 +45,6 @@ git clone https://github.com/Drizzy676/Fair-Hills-Restaurant.git
 
 3. Open `index.html` in your web browser.
 
-## 📸 Screenshots
-
-You can add screenshots of your website here.
 
 ##  Contributing
 
